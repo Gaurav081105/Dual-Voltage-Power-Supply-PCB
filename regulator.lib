@@ -1,0 +1,9 @@
+.subckt L7812 IN GND OUT
+R_q IN GND 4k
+B_out OUT GND V = min(12, max(0, V(IN,GND) - 2.0))
+.ends
+
+.subckt L7805 IN GND OUT
+R_q IN GND 4k
+B_out OUT GND V = min(5, max(0, V(IN,GND) - 2.0))
+.ends
